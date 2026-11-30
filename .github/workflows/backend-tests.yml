@@ -49,7 +49,7 @@ jobs:
       - uses: pnpm/action-setup@v6.1.1
         name: Install pnpm
         with:
-          version: 10
+          package_json_file: ./etherpad-lite/package.json
           run_install: false
       - name: Get pnpm store directory
         shell: bash
